@@ -1,0 +1,55 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h2>Create Account</h2>
+
+<form method="POST">
+
+{% csrf_token %}
+
+<div>
+<label>Username</label>
+<br>
+<input type="text" name="username" required>
+</div>
+
+<br>
+
+<div>
+<label>Email</label>
+<br>
+<input type="email" name="email" required>
+</div>
+
+<br>
+
+<div>
+<label>Password</label>
+<br>
+<input type="password" name="password" required>
+</div>
+
+<br>
+
+<div>
+<label>Account Type</label>
+<br>
+
+<select name="role">
+
+<option value="provider">Service Provider</option>
+<option value="client">Client</option>
+<option value="job_seeker">Job Seeker</option>
+
+</select>
+
+</div>
+
+<br>
+
+<button type="submit">Register</button>
+
+</form>
+
+{% endblock %}
